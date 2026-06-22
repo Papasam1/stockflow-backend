@@ -1,6 +1,13 @@
 # StockFlow Backend
 
+![release](https://img.shields.io/github/v/release/Papasam1/stockflow-backend)
+![license](https://img.shields.io/github/license/Papasam1/stockflow-backend)
+
 REST API for the StockFlow Inventory Management system — Node.js + Express + MongoDB.
+
+## Release
+
+Initial release: v0.1.0
 
 ## Project Structure
 
